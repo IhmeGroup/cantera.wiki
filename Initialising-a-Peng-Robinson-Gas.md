@@ -14,6 +14,6 @@ For Multi Species with Chung HP Correction:
 `rxns = ct.Reaction.listFromFile('RANPEHATmin.cti')`
 
 `gas = ct.Solution(thermo='PengRobinsonGas', kinetics='GasKinetics',`
-    `species=spec, reactions=rxns, transport_model='Chung')`
+    `species=spec, reactions=rxns, transport_model='Blend')`
 
 Note that Mix and Multi in default Cantera are for Ideal Gas 
