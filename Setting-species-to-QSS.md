@@ -26,4 +26,5 @@ Suppose you have a skeletal mechanism in Cantera's ctml format "mech_sk.xml", an
   </phase>
 ```
 Make sure to replace the field in `<phaseArray> ... </phaseArray>` with the name of the original (non-QSS) phase if it is not 'gas'. Replace 'QSS Species Here' with the QSS species separated with spaces, e.g. `CH* HCO HCCO`.
+
 3. Remove the QSS species you added to the QSS phase from the non-QSS phase above.
